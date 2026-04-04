@@ -1,5 +1,5 @@
 // Data/SampleData.swift
-// kidsapp
+// Copied from kidsapp
 
 import Foundation
 

@@ -1,5 +1,5 @@
 // Views/Logging/LogMealView.swift
-// kidsapp
+// Copied from kidsapp
 
 import SwiftUI
 

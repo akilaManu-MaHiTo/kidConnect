@@ -1,5 +1,9 @@
-// Views/ContentView.swift
-// kidsapp
+//
+//  ContentView.swift
+//  KidConnect
+//
+//  Main dashboard view (copied from kidsapp structure)
+//
 
 import SwiftUI
 

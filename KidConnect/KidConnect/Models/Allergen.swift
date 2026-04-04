@@ -1,5 +1,5 @@
 // Models/Allergen.swift
-// kidsapp
+// Copied from kidsapp
 
 import SwiftUI
 

@@ -1,5 +1,5 @@
 // Views/MealPlan/MealPlanView.swift
-// kidsapp
+// Copied from kidsapp
 
 import SwiftUI
 

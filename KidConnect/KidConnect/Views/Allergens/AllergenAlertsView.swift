@@ -1,5 +1,5 @@
 // Views/Allergens/AllergenAlertsView.swift
-// kidsapp
+// Copied from kidsapp
 
 import SwiftUI
 

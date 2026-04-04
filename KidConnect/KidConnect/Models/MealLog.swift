@@ -1,8 +1,9 @@
 // Models/MealLog.swift
-// kidsapp
+// Copied from kidsapp
 
 import Foundation
 import SwiftUI
+import Combine
 
 enum MealLogSource: String, Codable {
     case mealPlan

@@ -1,5 +1,5 @@
 // Models/MealDay.swift
-// kidsapp
+// Copied from kidsapp
 
 import Foundation
 

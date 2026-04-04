@@ -1,14 +1,14 @@
 //
-//  kidsappApp.swift
-//  kidsapp
+//  KidConnectApp.swift
+//  KidConnect
 //
-//  Created by Supun Liyanage on 3/20/26.
+//  Created by Supun Liyanage on 4/4/26.
 //
 
 import SwiftUI
 
 @main
-struct kidsappApp: App {
+struct KidConnectApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
